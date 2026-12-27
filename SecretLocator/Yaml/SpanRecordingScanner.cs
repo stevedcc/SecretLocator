@@ -5,7 +5,7 @@ namespace SecretLocator.Yaml;
 
 // Brief T72 (#171): the shared YAML layer that the extract readers, the marker fill (T73) and tocomment on the parser
 // (B7) read through. YamlDotNet's low-level Scanner and Parser only; its serialiser is never used
-// (TswapTests/Build/YamlDotNetUsageTests.cs).
+// (SecretLocator.Tests/YamlDotNetUsageTests.cs).
 
 /// <summary>
 /// The kind of a recorded scanner token. <see cref="Comment"/> stays last but is reserved and never produced (A2):

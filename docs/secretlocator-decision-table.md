@@ -3,7 +3,7 @@
 How the `SecretLocator` library judges a value scalar (`SecretLocator/DecisionTable.cs`): the cell table gives a judgement
 from what matched and which exclusion holds, then the first matching row of the override table decides, from the facts
 below. Its host's passes outside the table, tswap's, are in
-[its design](design/2026-12-171-bootstrap-design.md), under "Detection". The sources name the briefs that decided each
+[its design](https://github.com/stevedcc/TokenSwap/blob/develop/docs/design/2026-12-171-bootstrap-design.md), under "Detection". The sources name the briefs that decided each
 row. `SecretLocator.Tests/DesignDocTableTests.cs` compares these tables with the code.
 
 **Cell table** (36 rows, in the code's order):

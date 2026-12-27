@@ -56,7 +56,7 @@ public class SecretLocatorPublicApiTests
     [Fact]
     public void TheseTests_ReferenceTheLibraryAlone() =>
         Assert.Equal(["SecretLocator.csproj"], XDocument.Load(Path.Combine(Repository.Root(), "SecretLocator.Tests", "SecretLocator.Tests.csproj"))
-            .Descendants("ProjectReference").Select(r => r.Attribute("Include")!.Value.Split('/', '\\')[^1]));
+            .Descendants().Where(e => e.Name.LocalName.Equals("ProjectReference", StringComparison.OrdinalIgnoreCase)).Select(r => r.Attribute("Include")!.Value.Split('/', '\\')[^1]));
 
     public interface ISample;
 

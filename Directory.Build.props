@@ -1,0 +1,12 @@
+<Project>
+
+  <!--
+    Each project keeps a packages.lock.json: a full restore compares every package with the content hash there. Under
+    CI=true (GitHub Actions sets it) a restore fails instead of updating a lock file. global.json names the exact SDK.
+  -->
+  <PropertyGroup>
+    <RestorePackagesWithLockFile>true</RestorePackagesWithLockFile>
+    <RestoreLockedMode Condition="'$(CI)' == 'true'">true</RestoreLockedMode>
+  </PropertyGroup>
+
+</Project>
